@@ -1,0 +1,56 @@
+
+========================================
+Moon Pay API V1 Documentation Fetch Log
+Started: 2025-10-12T17:02:24.506Z
+========================================
+
+[ℹ️ INFO] Found 11 endpoints across 3 categories
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\docs.pay-with-moon\cards
+[ℹ️ INFO] [90m[1/11][0m Fetching cards/get_v1-api-gateway-card.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-card.md...
+[✅ SUCCESS] [90m[1/11][0m cards/get_v1-api-gateway-card.md - HTTP 200
+[ℹ️ INFO] [90m[2/11][0m Fetching cards/post_v1-api-gateway-card-card-product-id.md from https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-product-id.md...
+[✅ SUCCESS] [90m[2/11][0m cards/post_v1-api-gateway-card-card-product-id.md - HTTP 200
+[ℹ️ INFO] [90m[3/11][0m Fetching cards/get_v1-api-gateway-card-card-id.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-id.md...
+[✅ SUCCESS] [90m[3/11][0m cards/get_v1-api-gateway-card-card-id.md - HTTP 200
+[ℹ️ INFO] [90m[4/11][0m Fetching cards/post_v1-api-gateway-card-card-id-add-balance.md from https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-id-add-balance.md...
+[✅ SUCCESS] [90m[4/11][0m cards/post_v1-api-gateway-card-card-id-add-balance.md - HTTP 200
+[⚠️ WARNING] [90m[5/11][0m Freeze Card (Admin Only) - This should not be a user functionality - Admin/Internal only
+[ℹ️ INFO] [90m[5/11][0m Fetching cards/patch_v1-api-gateway-card-card-id-freeze.md from https://docs.paywithmoon.com/reference/patch_v1-api-gateway-card-card-id-freeze.md...
+[✅ SUCCESS] [90m[5/11][0m cards/patch_v1-api-gateway-card-card-id-freeze.md - HTTP 200
+[ℹ️ INFO] [90m[6/11][0m Fetching cards/get_v1-api-gateway-card-card-id-transactions.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-id-transactions.md...
+[✅ SUCCESS] [90m[6/11][0m cards/get_v1-api-gateway-card-card-id-transactions.md - HTTP 200
+[ℹ️ INFO] [90m[7/11][0m Fetching cards/get_v1-api-gateway-card-card-products.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-products.md...
+[✅ SUCCESS] [90m[7/11][0m cards/get_v1-api-gateway-card-card-products.md - HTTP 200
+[ℹ️ INFO] [90m[8/11][0m Fetching cards/post_v1-api-gateway-card-card-id-activate-1.md from https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-id-activate-1.md...
+[✅ SUCCESS] [90m[8/11][0m cards/post_v1-api-gateway-card-card-id-activate-1.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\docs.pay-with-moon\invoices
+[ℹ️ INFO] [90m[9/11][0m Fetching invoices/get_v1-api-gateway-onchain-invoice.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-onchain-invoice.md...
+[✅ SUCCESS] [90m[9/11][0m invoices/get_v1-api-gateway-onchain-invoice.md - HTTP 200
+[ℹ️ INFO] [90m[10/11][0m Fetching invoices/post_v1-api-gateway-onchain-invoice.md from https://docs.paywithmoon.com/reference/post_v1-api-gateway-onchain-invoice.md...
+[✅ SUCCESS] [90m[10/11][0m invoices/post_v1-api-gateway-onchain-invoice.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\docs.pay-with-moon\moon-reserve
+[ℹ️ INFO] [90m[11/11][0m Fetching moon_reserve/get_v1-api-gateway-moon-reserve.md from https://docs.paywithmoon.com/reference/get_v1-api-gateway-moon-reserve.md...
+[✅ SUCCESS] [90m[11/11][0m moon_reserve/get_v1-api-gateway-moon-reserve.md - HTTP 200
+
+========================================
+SUMMARY
+========================================
+
+Total endpoints processed: 11
+Successfully downloaded: 11
+Skipped (already existed): 0
+Errors (404s): 0
+Other errors: 0
+
+Breakdown by Category:
+
+cards:
+  Total: 8, Success: 8, Skipped: 0, 404s: 0, Other Errors: 0
+invoices:
+  Total: 2, Success: 2, Skipped: 0, 404s: 0, Other Errors: 0
+moon_reserve:
+  Total: 1, Success: 1, Skipped: 0, 404s: 0, Other Errors: 0
+
+========================================
+Completed: 2025-10-12T17:02:37.854Z
+========================================

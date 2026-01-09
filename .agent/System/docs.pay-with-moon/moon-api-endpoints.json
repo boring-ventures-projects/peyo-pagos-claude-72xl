@@ -1,0 +1,96 @@
+{
+  "cards": {
+    "moon_docs_category": "cards",
+    "endpoints": [
+      {
+        "name": "Get All Cards",
+        "method": "GET",
+        "path": "/v1/api-gateway/card",
+        "moon_docs_name": "get_v1-api-gateway-card",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-card"
+      },
+      {
+        "name": "Create a Card",
+        "method": "POST",
+        "path": "/v1/api-gateway/card/:cardProductId",
+        "moon_docs_name": "post_v1-api-gateway-card-card-product-id",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-product-id"
+      },
+      {
+        "name": "Get Card by ID",
+        "method": "GET",
+        "path": "/v1/api-gateway/card/:cardId",
+        "moon_docs_name": "get_v1-api-gateway-card-card-id",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-id"
+      },
+      {
+        "name": "Add Balance to Card",
+        "method": "POST",
+        "path": "/v1/api-gateway/card/:cardId/add-balance",
+        "moon_docs_name": "post_v1-api-gateway-card-card-id-add-balance",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-id-add-balance"
+      },
+      {
+        "name": "Freeze Card (Admin Only)",
+        "method": "PATCH",
+        "path": "/v1/api-gateway/card/:cardId/freeze",
+        "moon_docs_name": "patch_v1-api-gateway-card-card-id-freeze",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/patch_v1-api-gateway-card-card-id-freeze",
+        "notes": "This should not be a user functionality - Admin/Internal only"
+      },
+      {
+        "name": "Get Card Transactions",
+        "method": "GET",
+        "path": "/v1/api-gateway/card/:cardId/transactions",
+        "moon_docs_name": "get_v1-api-gateway-card-card-id-transactions",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-id-transactions"
+      },
+      {
+        "name": "Get Card Products",
+        "method": "GET",
+        "path": "/v1/api-gateway/card/card-products",
+        "moon_docs_name": "get_v1-api-gateway-card-card-products",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-card-card-products"
+      },
+      {
+        "name": "Activate Card",
+        "method": "POST",
+        "path": "/v1/api-gateway/card/:cardId/activate",
+        "moon_docs_name": "post_v1-api-gateway-card-card-id-activate-1",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/post_v1-api-gateway-card-card-id-activate-1"
+      }
+    ]
+  },
+  "invoices": {
+    "moon_docs_category": "invoices",
+    "endpoints": [
+      {
+        "name": "Get All Invoices",
+        "method": "GET",
+        "path": "/v1/api-gateway/onchain/invoice",
+        "moon_docs_name": "get_v1-api-gateway-onchain-invoice",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-onchain-invoice"
+      },
+      {
+        "name": "Create an Invoice",
+        "method": "POST",
+        "path": "/v1/api-gateway/onchain/invoice",
+        "moon_docs_name": "post_v1-api-gateway-onchain-invoice",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/post_v1-api-gateway-onchain-invoice"
+      }
+    ]
+  },
+  "moon_reserve": {
+    "moon_docs_category": "moon-reserve",
+    "endpoints": [
+      {
+        "name": "Get Moon Reserve Balance",
+        "method": "GET",
+        "path": "/v1/api-gateway/moon-reserve",
+        "moon_docs_name": "get_v1-api-gateway-moon-reserve",
+        "moon_docs_url": "https://docs.paywithmoon.com/reference/get_v1-api-gateway-moon-reserve"
+      }
+    ]
+  }
+}
+

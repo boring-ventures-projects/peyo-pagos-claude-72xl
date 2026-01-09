@@ -1,0 +1,201 @@
+
+========================================
+Bridge API Documentation Fetch Log
+Started: 2025-10-12T14:03:49.871Z
+========================================
+
+[ℹ️ INFO] Found 73 endpoints across 17 categories
+[⏭️ SKIPPED] [90m[1/73][0m customers/create-a-customer.md - File already exists
+[⏭️ SKIPPED] [90m[2/73][0m customers/get-all-customers.md - File already exists
+[⏭️ SKIPPED] [90m[3/73][0m customers/get-a-single-customer-object.md - File already exists
+[⏭️ SKIPPED] [90m[4/73][0m customers/delete-a-single-customer-object.md - File already exists
+[ℹ️ INFO] [90m[5/73][0m Fetching customers/request-a-hosted-url-for-customer-id-verification.md...
+[❌ ERROR] [90m[5/73][0m 404 - customers/request-a-hosted-url-for-customer-id-verification.md - URL: https://apidocs.bridge.xyz/api-reference/customers/request-a-hosted-url-for-customer-id-verification.md
+[⏭️ SKIPPED] [90m[6/73][0m customers/get-all-transfers.md - File already exists
+[⏭️ SKIPPED] [90m[7/73][0m customers/request-a-hosted-url-for-tos-acceptance-for-new-customer-creation.md - File already exists
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\external-accounts
+[ℹ️ INFO] [90m[8/73][0m Fetching external accounts/add-a-beneficiary-address-to-an-account-if-it-is-missing.md...
+[❌ ERROR] [90m[8/73][0m 404 - external accounts/add-a-beneficiary-address-to-an-account-if-it-is-missing.md - URL: https://apidocs.bridge.xyz/api-reference/external-accounts/add-a-beneficiary-address-to-an-account-if-it-is-missing.md
+[ℹ️ INFO] [90m[9/73][0m Fetching external accounts/retrieve-an-external-account-object.md...
+[✅ SUCCESS] [90m[9/73][0m external accounts/retrieve-an-external-account-object.md - HTTP 200
+[ℹ️ INFO] [90m[10/73][0m Fetching external accounts/create-a-new-external-account.md...
+[✅ SUCCESS] [90m[10/73][0m external accounts/create-a-new-external-account.md - HTTP 200
+[ℹ️ INFO] [90m[11/73][0m Fetching external accounts/get-all-external-accounts.md...
+[✅ SUCCESS] [90m[11/73][0m external accounts/get-all-external-accounts.md - HTTP 200
+[⏭️ SKIPPED] [90m[12/73][0m transfers/delete-a-transfer.md - File already exists
+[⏭️ SKIPPED] [90m[13/73][0m transfers/get-a-transfer.md - File already exists
+[⏭️ SKIPPED] [90m[14/73][0m transfers/create-a-transfer.md - File already exists
+[⏭️ SKIPPED] [90m[15/73][0m transfers/get-all-transfers.md - File already exists
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\prefunded-accounts
+[ℹ️ INFO] [90m[16/73][0m Fetching prefunded_accounts/get-details-for-a-specific-prefunded-account.md...
+[✅ SUCCESS] [90m[16/73][0m prefunded_accounts/get-details-for-a-specific-prefunded-account.md - HTTP 200
+[ℹ️ INFO] [90m[17/73][0m Fetching prefunded_accounts/get-a-list-of-all-prefunded-account.md...
+[✅ SUCCESS] [90m[17/73][0m prefunded_accounts/get-a-list-of-all-prefunded-account.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\liquidation-addresses
+[ℹ️ INFO] [90m[18/73][0m Fetching liquidation addresses/create-a-liquidation-address.md...
+[✅ SUCCESS] [90m[18/73][0m liquidation addresses/create-a-liquidation-address.md - HTTP 200
+[ℹ️ INFO] [90m[19/73][0m Fetching liquidation addresses/get-the-balance-of-a-liquidation-address.md...
+[❌ ERROR] [90m[19/73][0m 404 - liquidation addresses/get-the-balance-of-a-liquidation-address.md - URL: https://apidocs.bridge.xyz/api-reference/liquidation-addresses/get-the-balance-of-a-liquidation-address.md
+[ℹ️ INFO] [90m[20/73][0m Fetching liquidation addresses/get-all-liquidation-addresses-for-a-customer.md...
+[✅ SUCCESS] [90m[20/73][0m liquidation addresses/get-all-liquidation-addresses-for-a-customer.md - HTTP 200
+[ℹ️ INFO] [90m[21/73][0m Fetching liquidation addresses/get-a-liquidation-address.md...
+[✅ SUCCESS] [90m[21/73][0m liquidation addresses/get-a-liquidation-address.md - HTTP 200
+[ℹ️ INFO] [90m[22/73][0m Fetching liquidation addresses/get-drain-history-of-a-liquidation-address.md...
+[✅ SUCCESS] [90m[22/73][0m liquidation addresses/get-drain-history-of-a-liquidation-address.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\developers
+[ℹ️ INFO] [90m[23/73][0m Fetching developers/get-the-configured-fees.md...
+[✅ SUCCESS] [90m[23/73][0m developers/get-the-configured-fees.md - HTTP 200
+[ℹ️ INFO] [90m[24/73][0m Fetching developers/update-the-configured-fees.md...
+[✅ SUCCESS] [90m[24/73][0m developers/update-the-configured-fees.md - HTTP 200
+[ℹ️ INFO] [90m[25/73][0m Fetching developers/get-the-configured-fee-external-account.md...
+[✅ SUCCESS] [90m[25/73][0m developers/get-the-configured-fee-external-account.md - HTTP 200
+[ℹ️ INFO] [90m[26/73][0m Fetching developers/configure-a-fee-external-account.md...
+[✅ SUCCESS] [90m[26/73][0m developers/configure-a-fee-external-account.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\plaid-exchange-public-token
+[ℹ️ INFO] [90m[27/73][0m Fetching plaid_exchange_public_token/generate-a-plaid-link-token-for-a-customer.md...
+[❌ ERROR] [90m[27/73][0m 404 - plaid_exchange_public_token/generate-a-plaid-link-token-for-a-customer.md - URL: https://apidocs.bridge.xyz/api-reference/plaid-exchange-public-token/generate-a-plaid-link-token-for-a-customer.md
+[ℹ️ INFO] [90m[28/73][0m Fetching plaid_exchange_public_token/exchange-plaid-public-token-for-an-access-token.md...
+[❌ ERROR] [90m[28/73][0m 404 - plaid_exchange_public_token/exchange-plaid-public-token-for-an-access-token.md - URL: https://apidocs.bridge.xyz/api-reference/plaid-exchange-public-token/exchange-plaid-public-token-for-an-access-token.md
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\virtual-accounts
+[ℹ️ INFO] [90m[29/73][0m Fetching virtual accounts/create-a-virtual-account.md...
+[✅ SUCCESS] [90m[29/73][0m virtual accounts/create-a-virtual-account.md - HTTP 200
+[ℹ️ INFO] [90m[30/73][0m Fetching virtual accounts/list-virtual-accounts.md...
+[✅ SUCCESS] [90m[30/73][0m virtual accounts/list-virtual-accounts.md - HTTP 200
+[ℹ️ INFO] [90m[31/73][0m Fetching virtual accounts/virtual-account-activity.md...
+[✅ SUCCESS] [90m[31/73][0m virtual accounts/virtual-account-activity.md - HTTP 200
+[ℹ️ INFO] [90m[32/73][0m Fetching virtual accounts/virtual-account-activity-across-all-customers.md...
+[✅ SUCCESS] [90m[32/73][0m virtual accounts/virtual-account-activity-across-all-customers.md - HTTP 200
+[ℹ️ INFO] [90m[33/73][0m Fetching virtual accounts/simulate-ach.md...
+[❌ ERROR] [90m[33/73][0m 404 - virtual accounts/simulate-ach.md - URL: https://apidocs.bridge.xyz/api-reference/virtual-accounts/simulate-ach.md
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\static-memos
+[ℹ️ INFO] [90m[34/73][0m Fetching static memos/create-a-static-memo.md...
+[✅ SUCCESS] [90m[34/73][0m static memos/create-a-static-memo.md - HTTP 200
+[ℹ️ INFO] [90m[35/73][0m Fetching static memos/list-static-memos.md...
+[✅ SUCCESS] [90m[35/73][0m static memos/list-static-memos.md - HTTP 200
+[ℹ️ INFO] [90m[36/73][0m Fetching static memos/static-memo-activity.md...
+[✅ SUCCESS] [90m[36/73][0m static memos/static-memo-activity.md - HTTP 200
+[ℹ️ INFO] [90m[37/73][0m Fetching static memos/static-memo-activity-across-all-customers.md...
+[✅ SUCCESS] [90m[37/73][0m static memos/static-memo-activity-across-all-customers.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\cards
+[ℹ️ INFO] [90m[38/73][0m Fetching cards/create-card-pin-update-url.md...
+[✅ SUCCESS] [90m[38/73][0m cards/create-card-pin-update-url.md - HTTP 200
+[ℹ️ INFO] [90m[39/73][0m Fetching cards/retrive-a-card-account.md...
+[❌ ERROR] [90m[39/73][0m 404 - cards/retrive-a-card-account.md - URL: https://apidocs.bridge.xyz/api-reference/cards/retrive-a-card-account.md
+[ℹ️ INFO] [90m[40/73][0m Fetching cards/get-all-card-account.md...
+[❌ ERROR] [90m[40/73][0m 404 - cards/get-all-card-account.md - URL: https://apidocs.bridge.xyz/api-reference/cards/get-all-card-account.md
+[ℹ️ INFO] [90m[41/73][0m Fetching cards/provision-a-card-account.md...
+[✅ SUCCESS] [90m[41/73][0m cards/provision-a-card-account.md - HTTP 200
+[ℹ️ INFO] [90m[42/73][0m Fetching cards/place-a-freeze-on-the-card-account.md...
+[✅ SUCCESS] [90m[42/73][0m cards/place-a-freeze-on-the-card-account.md - HTTP 200
+[ℹ️ INFO] [90m[43/73][0m Fetching cards/unfreeze-the-card-account.md...
+[✅ SUCCESS] [90m[43/73][0m cards/unfreeze-the-card-account.md - HTTP 200
+[ℹ️ INFO] [90m[44/73][0m Fetching cards/create-a-mobile-wallet-push-provisioning-request.md...
+[✅ SUCCESS] [90m[44/73][0m cards/create-a-mobile-wallet-push-provisioning-request.md - HTTP 200
+[ℹ️ INFO] [90m[45/73][0m Fetching cards/retrieve-pending-card-authorizations.md...
+[✅ SUCCESS] [90m[45/73][0m cards/retrieve-pending-card-authorizations.md - HTTP 200
+[ℹ️ INFO] [90m[46/73][0m Fetching cards/retrieve-card-transactions.md...
+[✅ SUCCESS] [90m[46/73][0m cards/retrieve-card-transactions.md - HTTP 200
+[ℹ️ INFO] [90m[47/73][0m Fetching cards/create-a-funds-withdrawal-request.md...
+[✅ SUCCESS] [90m[47/73][0m cards/create-a-funds-withdrawal-request.md - HTTP 200
+[ℹ️ INFO] [90m[48/73][0m Fetching cards/retrieve-the-withdrawal-history-of-funds.md...
+[✅ SUCCESS] [90m[48/73][0m cards/retrieve-the-withdrawal-history-of-funds.md - HTTP 200
+[ℹ️ INFO] [90m[49/73][0m Fetching cards/retrieve-a-card-withdrawal.md...
+[✅ SUCCESS] [90m[49/73][0m cards/retrieve-a-card-withdrawal.md - HTTP 200
+[ℹ️ INFO] [90m[50/73][0m Fetching cards/generate-a-card-account-statement.md...
+[✅ SUCCESS] [90m[50/73][0m cards/generate-a-card-account-statement.md - HTTP 200
+[⏭️ SKIPPED] [90m[51/73][0m webhooks/get-all-webhook-endpoints.md - File already exists
+[⏭️ SKIPPED] [90m[52/73][0m webhooks/create-a-webhook-endpoint.md - File already exists
+[⏭️ SKIPPED] [90m[53/73][0m webhooks/update-a-webhook.md - File already exists
+[⏭️ SKIPPED] [90m[54/73][0m webhooks/delete-a-webhook.md - File already exists
+[⏭️ SKIPPED] [90m[55/73][0m webhooks/list-upcoming-events.md - File already exists
+[⏭️ SKIPPED] [90m[56/73][0m webhooks/view-logs.md - File already exists
+[⏭️ SKIPPED] [90m[57/73][0m webhooks/send-event.md - File already exists
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\lists
+[ℹ️ INFO] [90m[58/73][0m Fetching lists/get-occupation-codes.md...
+[✅ SUCCESS] [90m[58/73][0m lists/get-occupation-codes.md - HTTP 200
+[ℹ️ INFO] [90m[59/73][0m Fetching lists/get-countries.md...
+[✅ SUCCESS] [90m[59/73][0m lists/get-countries.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\bounceback-refund-policies
+[ℹ️ INFO] [90m[60/73][0m Fetching bounceback refund policies/get-all-crypto-return-policies.md...
+[❌ ERROR] [90m[60/73][0m 404 - bounceback refund policies/get-all-crypto-return-policies.md - URL: https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/get-all-crypto-return-policies.md
+[ℹ️ INFO] [90m[61/73][0m Fetching bounceback refund policies/create-a-new-crypto-return-policy.md...
+[❌ ERROR] [90m[61/73][0m 404 - bounceback refund policies/create-a-new-crypto-return-policy.md - URL: https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/create-a-new-crypto-return-policy.md
+[ℹ️ INFO] [90m[62/73][0m Fetching bounceback refund policies/update-an-existing-crypto-return-policy.md...
+[❌ ERROR] [90m[62/73][0m 404 - bounceback refund policies/update-an-existing-crypto-return-policy.md - URL: https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/update-an-existing-crypto-return-policy.md
+[ℹ️ INFO] [90m[63/73][0m Fetching bounceback refund policies/delete-a-single-crypto-return-policy-object.md...
+[❌ ERROR] [90m[63/73][0m 404 - bounceback refund policies/delete-a-single-crypto-return-policy-object.md - URL: https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/delete-a-single-crypto-return-policy-object.md
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\wallets
+[ℹ️ INFO] [90m[64/73][0m Fetching wallets/get-all-bridge-wallets.md...
+[❌ ERROR] [90m[64/73][0m 404 - wallets/get-all-bridge-wallets.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/get-all-bridge-wallets.md
+[ℹ️ INFO] [90m[65/73][0m Fetching wallets/get-total-balances-of-all-bridge-wallets.md...
+[❌ ERROR] [90m[65/73][0m 404 - wallets/get-total-balances-of-all-bridge-wallets.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/get-total-balances-of-all-bridge-wallets.md
+[ℹ️ INFO] [90m[66/73][0m Fetching wallets/get-transaction-history-for-a-bridge-wallet.md...
+[❌ ERROR] [90m[66/73][0m 404 - wallets/get-transaction-history-for-a-bridge-wallet.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/get-transaction-history-for-a-bridge-wallet.md
+[ℹ️ INFO] [90m[67/73][0m Fetching wallets/get-all-bridge-wallets-for-a-customer.md...
+[❌ ERROR] [90m[67/73][0m 404 - wallets/get-all-bridge-wallets-for-a-customer.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/get-all-bridge-wallets-for-a-customer.md
+[ℹ️ INFO] [90m[68/73][0m Fetching wallets/create-a-bridge-wallet.md...
+[❌ ERROR] [90m[68/73][0m 404 - wallets/create-a-bridge-wallet.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/create-a-bridge-wallet.md
+[ℹ️ INFO] [90m[69/73][0m Fetching wallets/get-a-bridge-wallet.md...
+[❌ ERROR] [90m[69/73][0m 404 - wallets/get-a-bridge-wallet.md - URL: https://apidocs.bridge.xyz/api-reference/wallets/get-a-bridge-wallet.md
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\batch-settlements
+[ℹ️ INFO] [90m[70/73][0m Fetching batch settlements/create-a-batch-settlement-schedule.md...
+[✅ SUCCESS] [90m[70/73][0m batch settlements/create-a-batch-settlement-schedule.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\kyc-links
+[ℹ️ INFO] [90m[71/73][0m Fetching kyc links/generate-the-links-needs-to-complete-kyc-for-an-individual-or-business.md...
+[✅ SUCCESS] [90m[71/73][0m kyc links/generate-the-links-needs-to-complete-kyc-for-an-individual-or-business.md - HTTP 200
+[ℹ️ INFO] [90m[72/73][0m Fetching kyc links/check-the-status-of-a-kyc-link.md...
+[✅ SUCCESS] [90m[72/73][0m kyc links/check-the-status-of-a-kyc-link.md - HTTP 200
+[ℹ️ INFO] Created directory: C:\Users\IntiRraptor\Desktop\Boring.Studio.Inc\Peyo_Pagos\.agent\System\bridge.xyz-docs\exchange-rates
+[ℹ️ INFO] [90m[73/73][0m Fetching exchange rates/get-current-exchange-rate-between-two-currencies.md...
+[✅ SUCCESS] [90m[73/73][0m exchange rates/get-current-exchange-rate-between-two-currencies.md - HTTP 200
+
+========================================
+SUMMARY
+========================================
+
+Total endpoints processed: 73
+Successfully downloaded: 38
+Skipped (already existed): 17
+Errors (404s): 18
+Other errors: 0
+
+Breakdown by Category:
+
+customers:
+  Total: 7, Success: 0, Skipped: 6, 404s: 1, Other Errors: 0
+external accounts:
+  Total: 4, Success: 3, Skipped: 0, 404s: 1, Other Errors: 0
+transfers:
+  Total: 4, Success: 0, Skipped: 4, 404s: 0, Other Errors: 0
+prefunded_accounts:
+  Total: 2, Success: 2, Skipped: 0, 404s: 0, Other Errors: 0
+liquidation addresses:
+  Total: 5, Success: 4, Skipped: 0, 404s: 1, Other Errors: 0
+developers:
+  Total: 4, Success: 4, Skipped: 0, 404s: 0, Other Errors: 0
+plaid_exchange_public_token:
+  Total: 2, Success: 0, Skipped: 0, 404s: 2, Other Errors: 0
+virtual accounts:
+  Total: 5, Success: 4, Skipped: 0, 404s: 1, Other Errors: 0
+static memos:
+  Total: 4, Success: 4, Skipped: 0, 404s: 0, Other Errors: 0
+cards:
+  Total: 13, Success: 11, Skipped: 0, 404s: 2, Other Errors: 0
+webhooks:
+  Total: 7, Success: 0, Skipped: 7, 404s: 0, Other Errors: 0
+lists:
+  Total: 2, Success: 2, Skipped: 0, 404s: 0, Other Errors: 0
+bounceback refund policies:
+  Total: 4, Success: 0, Skipped: 0, 404s: 4, Other Errors: 0
+wallets:
+  Total: 6, Success: 0, Skipped: 0, 404s: 6, Other Errors: 0
+batch settlements:
+  Total: 1, Success: 1, Skipped: 0, 404s: 0, Other Errors: 0
+kyc links:
+  Total: 2, Success: 2, Skipped: 0, 404s: 0, Other Errors: 0
+exchange rates:
+  Total: 1, Success: 1, Skipped: 0, 404s: 0, Other Errors: 0
+
+========================================
+Completed: 2025-10-12T14:04:58.383Z
+========================================

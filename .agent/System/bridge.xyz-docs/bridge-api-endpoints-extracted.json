@@ -1,0 +1,598 @@
+{
+  "customers": {
+    "bridge_docs_category": "customers",
+    "endpoints": [
+      {
+        "name": "Create a customer",
+        "method": "POST",
+        "path": "/customers",
+        "bridge_docs_name": "create-a-customer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/create-a-customer"
+      },
+      {
+        "name": "Get all customers",
+        "method": "GET",
+        "path": "/customers",
+        "bridge_docs_name": "get-all-customers",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/get-all-customers"
+      },
+      {
+        "name": "Get a single customer object",
+        "method": "GET",
+        "path": "/customers/:customerID",
+        "bridge_docs_name": "get-a-single-customer-object",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/get-a-single-customer-object"
+      },
+      {
+        "name": "Delete a single customer object",
+        "method": "DELETE",
+        "path": "/customers/:customerID",
+        "bridge_docs_name": "delete-a-single-customer-object",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/delete-a-single-customer-object"
+      },
+      {
+        "name": "Request a hosted URL for customer ID verification.",
+        "method": "GET",
+        "path": "/customers/:customerID/id_verification_link",
+        "bridge_docs_name": "request-a-hosted-url-for-customer-id-verification",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/request-a-hosted-url-for-customer-id-verification"
+      },
+      {
+        "name": "Get all transfers",
+        "method": "GET",
+        "path": "/customers/:customerID/transfers",
+        "bridge_docs_name": "get-all-transfers",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/get-all-transfers"
+      },
+      {
+        "name": "Request a hosted URL for ToS acceptance for new customer creation",
+        "method": "POST",
+        "path": "/customers/tos_links",
+        "bridge_docs_name": "request-a-hosted-url-for-tos-acceptance-for-new-customer-creation",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/customers/request-a-hosted-url-for-tos-acceptance-for-new-customer-creation"
+      }
+    ]
+  },
+  "external accounts": {
+    "bridge_docs_category": "external-accounts",
+    "endpoints": [
+      {
+        "name": "Add a beneficiary address to an account if it is missing",
+        "method": "PUT",
+        "path": "/customers/:customerID/external_accounts/:externalAccountID",
+        "bridge_docs_name": "add-a-beneficiary-address-to-an-account-if-it-is-missing",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/external-accounts/add-a-beneficiary-address-to-an-account-if-it-is-missing"
+      },
+      {
+        "name": "Retrieve an external account object",
+        "method": "GET",
+        "path": "/customers/:customerID/external_accounts/:externalAccountID",
+        "bridge_docs_name": "retrieve-an-external-account-object",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/external-accounts/retrieve-an-external-account-object"
+      },
+      {
+        "name": "Create a new external account",
+        "method": "POST",
+        "path": "/customers/:customerID/external_accounts",
+        "bridge_docs_name": "create-a-new-external-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/external-accounts/create-a-new-external-account"
+      },
+      {
+        "name": "Get all external accounts",
+        "method": "GET",
+        "path": "/customers/:customerID/external_accounts",
+        "bridge_docs_name": "get-all-external-accounts",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/external-accounts/get-all-external-accounts"
+      }
+    ]
+  },
+  "transfers": {
+    "bridge_docs_category": "transfers",
+    "endpoints": [
+      {
+        "name": "Delete a transfer",
+        "method": "DELETE",
+        "path": "/transfers/:transferID",
+        "bridge_docs_name": "delete-a-transfer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/transfers/delete-a-transfer"
+      },
+      {
+        "name": "Get a transfer",
+        "method": "GET",
+        "path": "/transfers/:transferID",
+        "bridge_docs_name": "get-a-transfer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/transfers/get-a-transfer"
+      },
+      {
+        "name": "Create a transfer",
+        "method": "POST",
+        "path": "/transfers",
+        "bridge_docs_name": "create-a-transfer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/transfers/create-a-transfer"
+      },
+      {
+        "name": "Get all transfers",
+        "method": "GET",
+        "path": "/transfers",
+        "bridge_docs_name": "get-all-transfers",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/transfers/get-all-transfers"
+      }
+    ]
+  },
+  "prefunded_accounts": {
+    "bridge_docs_category": "prefunded-accounts",
+    "endpoints": [
+      {
+        "name": "{prefundedAccountID} - Get details for a specific Prefunded Account",
+        "method": "GET",
+        "path": "/prefunded_accounts/:prefundedAccountID",
+        "bridge_docs_name": "get-details-for-a-specific-prefunded-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/prefunded-accounts/get-details-for-a-specific-prefunded-account"
+      },
+      {
+        "name": "Get a list of all Prefunded Account",
+        "method": "GET",
+        "path": "/prefunded_accounts",
+        "bridge_docs_name": "get-a-list-of-all-prefunded-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/prefunded-accounts/get-a-list-of-all-prefunded-account"
+      }
+    ]
+  },
+  "liquidation addresses": {
+    "bridge_docs_category": "liquidation-addresses",
+    "endpoints": [
+      {
+        "name": "Create a liquidation address",
+        "method": "POST",
+        "path": "/customers/:customerID/liquidation_addresses",
+        "bridge_docs_name": "create-a-liquidation-address",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/liquidation-addresses/create-a-liquidation-address"
+      },
+      {
+        "name": "Get the balance of a liquidation address",
+        "method": "GET",
+        "path": "/customers/:customerID/liquidation_addresses/:liquidationAddressID/balances",
+        "bridge_docs_name": "get-the-balance-of-a-liquidation-address",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/liquidation-addresses/get-the-balance-of-a-liquidation-address"
+      },
+      {
+        "name": "Get all liquidation addresses for a customer",
+        "method": "GET",
+        "path": "/customers/:customerID/liquidation_addresses/",
+        "bridge_docs_name": "get-all-liquidation-addresses-for-a-customer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/liquidation-addresses/get-all-liquidation-addresses-for-a-customer"
+      },
+      {
+        "name": "Get a liquidation address",
+        "method": "GET",
+        "path": "/customers/:customerID/liquidation_addresses/:liquidationAddressID",
+        "bridge_docs_name": "get-a-liquidation-address",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/liquidation-addresses/get-a-liquidation-address"
+      },
+      {
+        "name": "Get drain history of a liquidation address",
+        "method": "GET",
+        "path": "/customers/:customerID/liquidation_addresses/:liquidationAddressID/drains",
+        "bridge_docs_name": "get-drain-history-of-a-liquidation-address",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/liquidation-addresses/get-drain-history-of-a-liquidation-address"
+      }
+    ]
+  },
+  "developers": {
+    "bridge_docs_category": "developers",
+    "endpoints": [
+      {
+        "name": "fees - Get the configured fees",
+        "method": "GET",
+        "path": "/developer/fees",
+        "bridge_docs_name": "get-the-configured-fees",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/developers/get-the-configured-fees"
+      },
+      {
+        "name": "fees - Update the configured fees",
+        "method": "POST",
+        "path": "/developer/fees",
+        "bridge_docs_name": "update-the-configured-fees",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/developers/update-the-configured-fees"
+      },
+      {
+        "name": "fee_external_account - Get the configured fee External Account",
+        "method": "GET",
+        "path": "/developer/fee_external_account",
+        "bridge_docs_name": "get-the-configured-fee-external-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/developers/get-the-configured-fee-external-account"
+      },
+      {
+        "name": "fee_external_account - Configure a fee External Account",
+        "method": "POST",
+        "path": "/developer/fee_external_account",
+        "bridge_docs_name": "configure-a-fee-external-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/developers/configure-a-fee-external-account"
+      }
+    ]
+  },
+  "plaid_exchange_public_token": {
+    "bridge_docs_category": "plaid-exchange-public-token",
+    "endpoints": [
+      {
+        "name": "Generate a Plaid Link token for a customer",
+        "method": "POST",
+        "path": "/customers/:customerID/plaid_link_requests",
+        "bridge_docs_name": "generate-a-plaid-link-token-for-a-customer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/plaid-exchange-public-token/generate-a-plaid-link-token-for-a-customer"
+      },
+      {
+        "name": "Exchange Plaid public token for an access token",
+        "method": "POST",
+        "path": "/plaid_exchange_public_token/:link_token",
+        "bridge_docs_name": "exchange-plaid-public-token-for-an-access-token",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/plaid-exchange-public-token/exchange-plaid-public-token-for-an-access-token"
+      }
+    ]
+  },
+  "virtual accounts": {
+    "bridge_docs_category": "virtual-accounts",
+    "endpoints": [
+      {
+        "name": "Create a Virtual Account",
+        "method": "POST",
+        "path": "/customers/:customerID/virtual_accounts",
+        "bridge_docs_name": "create-a-virtual-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/virtual-accounts/create-a-virtual-account"
+      },
+      {
+        "name": "List Virtual Accounts",
+        "method": "GET",
+        "path": "/customers/:customerID/virtual_accounts",
+        "bridge_docs_name": "list-virtual-accounts",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/virtual-accounts/list-virtual-accounts"
+      },
+      {
+        "name": "Virtual Account Activity",
+        "method": "GET",
+        "path": "/customers/:customerID/virtual_accounts/:virtualAccountID/history",
+        "bridge_docs_name": "virtual-account-activity",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/virtual-accounts/virtual-account-activity"
+      },
+      {
+        "name": "Virtual Account Activity Across All Customers",
+        "method": "GET",
+        "path": "/virtual_accounts/history",
+        "bridge_docs_name": "virtual-account-activity-across-all-customers",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/virtual-accounts/virtual-account-activity-across-all-customers"
+      },
+      {
+        "name": "Simulate ACH",
+        "method": "POST",
+        "path": "/customers/:customerID/virtual_accounts/:virtualAccountID/simulate",
+        "bridge_docs_name": "simulate-ach",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/virtual-accounts/simulate-ach"
+      }
+    ]
+  },
+  "static memos": {
+    "bridge_docs_category": "static-memos",
+    "endpoints": [
+      {
+        "name": "Create a Static Memo",
+        "method": "POST",
+        "path": "/customers/:customerID/static_memos",
+        "bridge_docs_name": "create-a-static-memo",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/static-memos/create-a-static-memo"
+      },
+      {
+        "name": "List Static Memos",
+        "method": "GET",
+        "path": "/customers/:customerID/static_memos",
+        "bridge_docs_name": "list-static-memos",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/static-memos/list-static-memos"
+      },
+      {
+        "name": "Static Memo Activity",
+        "method": "GET",
+        "path": "/customers/:customerID/static_memos/:staticMemoID/history",
+        "bridge_docs_name": "static-memo-activity",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/static-memos/static-memo-activity"
+      },
+      {
+        "name": "Static Memo Activity Across All Customers",
+        "method": "GET",
+        "path": "/static_memos/history",
+        "bridge_docs_name": "static-memo-activity-across-all-customers",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/static-memos/static-memo-activity-across-all-customers"
+      }
+    ]
+  },
+  "cards": {
+    "bridge_docs_category": "cards",
+    "endpoints": [
+      {
+        "name": "Create Card PIN Update URL",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/pin",
+        "bridge_docs_name": "create-card-pin-update-url",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/create-card-pin-update-url"
+      },
+      {
+        "name": "Retrive a Card Account",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}",
+        "bridge_docs_name": "retrive-a-card-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/retrive-a-card-account"
+      },
+      {
+        "name": "Get All Card Account",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts",
+        "bridge_docs_name": "get-all-card-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/get-all-card-account"
+      },
+      {
+        "name": "Provision a Card Account",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/unfreeze",
+        "bridge_docs_name": "provision-a-card-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/provision-a-card-account"
+      },
+      {
+        "name": "Place a freeze on the card account",
+        "method": "POST",
+        "path": "/v0/customers/{customerID}/card_accounts/{cardAccountID}/freeze",
+        "bridge_docs_name": "place-a-freeze-on-the-card-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/place-a-freeze-on-the-card-account"
+      },
+      {
+        "name": "Unfreeze the Card Account",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/unfreeze",
+        "bridge_docs_name": "unfreeze-the-card-account",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/unfreeze-the-card-account"
+      },
+      {
+        "name": "Create a mobile wallet push provisioning request",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/create_mobile_wallet_provisioning_request",
+        "bridge_docs_name": "create-a-mobile-wallet-push-provisioning-request",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/create-a-mobile-wallet-push-provisioning-request"
+      },
+      {
+        "name": "Retrieve pending card authorizations",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/authorizations",
+        "bridge_docs_name": "retrieve-pending-card-authorizations",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/retrieve-pending-card-authorizations"
+      },
+      {
+        "name": "Retrieve card transactions",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/transactions",
+        "bridge_docs_name": "retrieve-card-transactions",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/retrieve-card-transactions"
+      },
+      {
+        "name": "Create a Funds Withdrawal request",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/withdrawals",
+        "bridge_docs_name": "create-a-funds-withdrawal-request",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/create-a-funds-withdrawal-request"
+      },
+      {
+        "name": "Retrieve the withdrawal history of funds",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/withdrawals",
+        "bridge_docs_name": "retrieve-the-withdrawal-history-of-funds",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/retrieve-the-withdrawal-history-of-funds"
+      },
+      {
+        "name": "Retrieve a card withdrawal",
+        "method": "GET",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}/withdrawals/{cardWithdrawalID}",
+        "bridge_docs_name": "retrieve-a-card-withdrawal",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/retrieve-a-card-withdrawal"
+      },
+      {
+        "name": "Generate a card account statement",
+        "method": "POST",
+        "path": "/customers/{customerID}/card_accounts/{cardAccountID}",
+        "bridge_docs_name": "generate-a-card-account-statement",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/cards/generate-a-card-account-statement"
+      }
+    ]
+  },
+  "webhooks": {
+    "bridge_docs_category": "webhooks",
+    "endpoints": [
+      {
+        "name": "Get all webhook endpoints",
+        "method": "GET",
+        "path": "/webhooks",
+        "bridge_docs_name": "get-all-webhook-endpoints",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/get-all-webhook-endpoints"
+      },
+      {
+        "name": "Create a webhook endpoint",
+        "method": "POST",
+        "path": "/webhooks",
+        "bridge_docs_name": "create-a-webhook-endpoint",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/create-a-webhook-endpoint"
+      },
+      {
+        "name": "Update a webhook",
+        "method": "PUT",
+        "path": "/webhooks/{webhookID}",
+        "bridge_docs_name": "update-a-webhook",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/update-a-webhook"
+      },
+      {
+        "name": "Delete a webhook",
+        "method": "DELETE",
+        "path": "/webhooks/{webhookID}",
+        "bridge_docs_name": "delete-a-webhook",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/delete-a-webhook"
+      },
+      {
+        "name": "List upcoming events",
+        "method": "GET",
+        "path": "/webhooks/{webhookID}/events",
+        "bridge_docs_name": "list-upcoming-events",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/list-upcoming-events"
+      },
+      {
+        "name": "View logs",
+        "method": "GET",
+        "path": "/webhooks/{webhookID}/logs",
+        "bridge_docs_name": "view-logs",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/view-logs"
+      },
+      {
+        "name": "Send event",
+        "method": "POST",
+        "path": "/webhooks/{webhookID}/send",
+        "bridge_docs_name": "send-event",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/webhooks/send-event"
+      }
+    ]
+  },
+  "lists": {
+    "bridge_docs_category": "lists",
+    "endpoints": [
+      {
+        "name": "occupation_codes - Get occupation codes",
+        "method": "GET",
+        "path": "/lists/occupation_codes",
+        "bridge_docs_name": "get-occupation-codes",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/lists/get-occupation-codes"
+      },
+      {
+        "name": "countries - Get countries",
+        "method": "GET",
+        "path": "/lists/countries",
+        "bridge_docs_name": "get-countries",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/lists/get-countries"
+      }
+    ]
+  },
+  "bounceback refund policies": {
+    "bridge_docs_category": "bounceback-refund-policies",
+    "endpoints": [
+      {
+        "name": "Get all crypto return policies",
+        "method": "GET",
+        "path": "/crypto_return_policies",
+        "bridge_docs_name": "get-all-crypto-return-policies",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/get-all-crypto-return-policies"
+      },
+      {
+        "name": "Create a new crypto return policy",
+        "method": "POST",
+        "path": "/crypto_return_policies",
+        "bridge_docs_name": "create-a-new-crypto-return-policy",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/create-a-new-crypto-return-policy"
+      },
+      {
+        "name": "Update an existing crypto return policy",
+        "method": "PUT",
+        "path": "/crypto_return_policies/{policyID}",
+        "bridge_docs_name": "update-an-existing-crypto-return-policy",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/update-an-existing-crypto-return-policy"
+      },
+      {
+        "name": "Delete a single crypto return policy object",
+        "method": "DELETE",
+        "path": "/crypto_return_policies/{policyID}",
+        "bridge_docs_name": "delete-a-single-crypto-return-policy-object",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/bounceback-refund-policies/delete-a-single-crypto-return-policy-object"
+      }
+    ]
+  },
+  "wallets": {
+    "bridge_docs_category": "wallets",
+    "endpoints": [
+      {
+        "name": "Get all Bridge Wallets",
+        "method": "GET",
+        "path": "/wallets",
+        "bridge_docs_name": "get-all-bridge-wallets",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/get-all-bridge-wallets"
+      },
+      {
+        "name": "Get total balances of all Bridge Wallets",
+        "method": "GET",
+        "path": "/wallets/total_balances",
+        "bridge_docs_name": "get-total-balances-of-all-bridge-wallets",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/get-total-balances-of-all-bridge-wallets"
+      },
+      {
+        "name": "Get transaction history for a Bridge Wallet",
+        "method": "GET",
+        "path": "/wallets/{bridgeWalletID}/history",
+        "bridge_docs_name": "get-transaction-history-for-a-bridge-wallet",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/get-transaction-history-for-a-bridge-wallet"
+      },
+      {
+        "name": "Get all Bridge Wallets for a customer",
+        "method": "GET",
+        "path": "/customers/{customerID}/wallets",
+        "bridge_docs_name": "get-all-bridge-wallets-for-a-customer",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/get-all-bridge-wallets-for-a-customer"
+      },
+      {
+        "name": "Create a Bridge Wallet",
+        "method": "POST",
+        "path": "/customers/{customerID}/wallets",
+        "bridge_docs_name": "create-a-bridge-wallet",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/create-a-bridge-wallet"
+      },
+      {
+        "name": "Get a Bridge Wallet",
+        "method": "GET",
+        "path": "/customers/{customerID}/wallets/{bridgeWalletID}",
+        "bridge_docs_name": "get-a-bridge-wallet",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/wallets/get-a-bridge-wallet"
+      }
+    ]
+  },
+  "batch settlements": {
+    "bridge_docs_category": "batch-settlements",
+    "endpoints": [
+      {
+        "name": "Create a Batch Settlement Schedule",
+        "method": "POST",
+        "path": "/customers/{customerID}/batch_settlement_schedules",
+        "bridge_docs_name": "create-a-batch-settlement-schedule",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/batch-settlements/create-a-batch-settlement-schedule"
+      }
+    ]
+  },
+  "kyc links": {
+    "bridge_docs_category": "kyc-links",
+    "endpoints": [
+      {
+        "name": "Generate the Links needs to complete KYC for an individual or business",
+        "method": "POST",
+        "path": "/kyc_links",
+        "bridge_docs_name": "generate-the-links-needs-to-complete-kyc-for-an-individual-or-business",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/kyc-links/generate-the-links-needs-to-complete-kyc-for-an-individual-or-business"
+      },
+      {
+        "name": "Check the status of a KYC link",
+        "method": "GET",
+        "path": "/kyc_links",
+        "bridge_docs_name": "check-the-status-of-a-kyc-link",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/kyc-links/check-the-status-of-a-kyc-link"
+      }
+    ]
+  },
+  "exchange rates": {
+    "bridge_docs_category": "exchange-rates",
+    "endpoints": [
+      {
+        "name": "Get current exchange rate between two currencies.",
+        "method": "GET",
+        "path": "/exchange_rates",
+        "bridge_docs_name": "get-current-exchange-rate-between-two-currencies",
+        "bridge_docs_url": "https://apidocs.bridge.xyz/api-reference/exchange-rates/get-current-exchange-rate-between-two-currencies"
+      }
+    ]
+  }
+}
